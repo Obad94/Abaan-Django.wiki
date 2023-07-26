@@ -22,15 +22,32 @@ Abaan-Django is a lucid Django production starter kit designed to provide a soli
 * Documentation and Examples: The repository provides detailed documentation and code examples to guide you through various aspects of using Abaan-Django.
 
 ### Getting Started
+
+#### Prerequisites
+Before you begin, please ensure that you have Python 3.x and pip installed on your system.
+
 To get started with Abaan-Django, follow the steps below:
 
+#### Installation
+Clone the repository:
+
 1. Clone the repository: git clone https://github.com/Obad94/Abaan-Django.git
-2. Install the necessary dependencies: pip install -r requirements.txt
-3. Configure the project settings according to your requirements (see the [Configuration] section for details).
-4. Start building your Django project on top of Abaan-Django.
+2. Change into the project directory: cd Abaan
+3. Run the setup target using Make to install the required packages and dependencies: make setup
+4. Install the necessary dependencies: pip install -r requirements.txt
+5. Configure the project settings according to your requirements (see the [Configuration] section for details).
+6. Start building your Django project on top of Abaan-Django.
 
 ### Usage
 Detailed instructions on how to use Abaan-Django in your Django project will be provided here. This section will cover topics such as project structure, directory explanations, and how to utilize the included features effectively.
+
+To run the Django development server, activate the virtual environment:
+`pipenv shell`
+
+Then, start the server:
+`python3 manage.py runserver`
+
+Now you should be able to access your Django project at 'http://localhost:8000/'.
 
 ### Configuration
 The configuration of Abaan-Django involves various aspects such as database settings, caching, logging, and more. This section will provide detailed information on configuring and customizing these settings to suit your specific needs.
