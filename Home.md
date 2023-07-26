@@ -17,8 +17,11 @@ Abaan-Django is a lucid Django production starter kit designed to provide a soli
 
 ### Features
 Lucid Project Structure: Abaan-Django follows a well-organized project structure that promotes code clarity and maintainability.
+
 Production-Ready Configuration: It includes pre-configured settings and configurations suitable for production environments, allowing you to deploy your Django project with confidence.
+
 Essential Django Packages: Abaan-Django comes with commonly used Django packages pre-installed, saving you time and effort in setting up your project.
+
 Documentation and Examples: The repository provides detailed documentation and code examples to guide you through various aspects of using Abaan-Django.
 
 ### Getting Started
