@@ -31,10 +31,10 @@ To get started with Abaan-Django, follow the steps below:
 #### Installation
 Clone the repository:
 
-1. Clone the repository: git clone https://github.com/Obad94/Abaan-Django.git
-2. Change into the project directory: cd Abaan
-3. Run the setup target using Make to install the required packages and dependencies: make setup
-4. Install the necessary dependencies: pip install -r requirements.txt
+1. Clone the repository: `git clone https://github.com/Obad94/Abaan-Django.git`
+2. Change into the project directory: `cd Abaan`
+3. Run the setup target using Make to install the required packages and dependencies: `make setup`
+4. Install the necessary dependencies: `pip install -r requirements.txt`
 5. Configure the project settings according to your requirements (see the [Configuration] section for details).
 6. Start building your Django project on top of Abaan-Django.
 
