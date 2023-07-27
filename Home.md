@@ -53,7 +53,7 @@ Now you should be able to access your Django project at 'http://localhost:8000/'
 The configuration of Abaan-Django involves various aspects such as database settings, caching, logging, and more. This section will provide detailed information on configuring and customizing these settings to suit your specific needs.
 
 ### Contributing
-Contributions to Abaan-Django are welcome! If you find any issues, have suggestions for improvements, or want to contribute new features, please refer to the [CONTRIBUTING.md](../CONTRIBUTING.md)  file for guidelines on how to contribute.
+Contributions to Abaan-Django are welcome! If you find any issues, have suggestions for improvements, or want to contribute new features, please refer to the [CONTRIBUTING.md](https://github.com/Obad94/Abaan-Django/blob/main/CONTRIBUTING.md)  file for guidelines on how to contribute.
 
 License
 Abaan-Django is released under the [MIT License]. Please review the license file for more information about the usage and distribution of this project.
