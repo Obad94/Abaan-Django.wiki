@@ -55,7 +55,7 @@ The configuration of Abaan-Django involves various aspects such as database sett
 ### Contributing
 Contributions to Abaan-Django are welcome! If you find any issues, have suggestions for improvements, or want to contribute new features, please refer to the [CONTRIBUTING.md](https://github.com/Obad94/Abaan-Django/blob/main/CONTRIBUTING.md)  file for guidelines on how to contribute.
 
-License
+### License
 Abaan-Django is released under the [MIT License](https://github.com/Obad94/Abaan-Django/blob/main/LICENSE). Please review the license file for more information about the usage and distribution of this project.
 
 Please feel free to add more sections, code snippets, or any other relevant information to make it comprehensive and helpful for users.
